@@ -1,0 +1,17 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "discord-questionnaire",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-10-01",
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "discord-questionnaire",
+			"database_id": "8316da5b-04c6-4724-b5b3-326c97872ccb",
+			"migrations_dir": "migrations"
+		}
+	]
+}
